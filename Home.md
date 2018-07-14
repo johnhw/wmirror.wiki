@@ -1,9 +1,9 @@
-[Notes]
+[[Notes|notes]]
 
-[RPi configuration]
+[[RPi configuration|rpi]]
 
-[Design]
+[[Design|design]]
 
-[Flask]
+[[Flask|flask]]
 
 
