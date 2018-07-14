@@ -1,6 +1,6 @@
 ## Architecture
 
-* Flask server, collects/caches data from various sources and serves it up
+* [Bottle](https://bottlepy.org/docs/dev/) server, collects/caches data from various sources and serves it up
 * JS front end, running in chromium kiosk mode
 * Robust structure -- each on-screen component should be able to failover safely
 * Auto-update via github (check for new updates)
