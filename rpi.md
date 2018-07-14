@@ -1,3 +1,6 @@
+## Timing
+* Enable ntp, either with [this](https://raspberrypi.stackexchange.com/questions/8231/how-to-force-ntpd-to-update-date-time-after-boot) or [this](http://raspberrypi.tomasgreno.cz/ntp-client-and-server.html)
+
 ## Watchdog
 
 * Enable watchdog
